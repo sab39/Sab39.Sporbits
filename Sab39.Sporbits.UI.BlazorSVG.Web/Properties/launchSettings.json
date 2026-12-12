@@ -9,7 +9,6 @@
         "Sporbits__RenderMode": "Server"
       },
       "dotnetRunMessages": true,
-      "inspectUri": "{wsProtocol}://{url.hostname}:{url.port}/_framework/debug/ws-proxy?browser={browserInspectUri}",
       "applicationUrl": "https://localhost:7095;http://localhost:5264"
     },
     "Sporbits wasm": {
@@ -20,7 +19,6 @@
         "Sporbits__RenderMode": "Client"
       },
       "dotnetRunMessages": true,
-      "inspectUri": "{wsProtocol}://{url.hostname}:{url.port}/_framework/debug/ws-proxy?browser={browserInspectUri}",
       "applicationUrl": "https://localhost:7095;http://localhost:5264"
     }
   }
